@@ -1,0 +1,264 @@
+{
+  "_schema_version": 4,
+  "org": {
+    "id": "org_default",
+    "name": "大团队",
+    "created_at": "2026-02-06 17:22:12",
+    "updated_at": "2026-02-06 17:22:12"
+  },
+  "groups": [
+    {
+      "id": "9b051550",
+      "name": "测试团队",
+      "description": "用于功能测试的虚拟团队",
+      "tags": [],
+      "created_at": "2026-02-06 17:22:12",
+      "updated_at": "2026-02-06 17:22:12"
+    }
+  ],
+  "people": [
+    {
+      "id": "e9dcdbd6",
+      "name": "李明",
+      "phone": "13812345678",
+      "email": "liming@example.com",
+      "dedup": {
+        "strategy": "phone_then_email",
+        "key": "phone:13812345678"
+      },
+      "created_at": "2026-02-06 17:22:12",
+      "updated_at": "2026-02-06 17:22:12",
+      "profile": {
+        "姓名": "李明",
+        "电话": "13812345678",
+        "邮箱": "liming@example.com",
+        "学历": "硕士",
+        "学校": "清华大学",
+        "专业": "计算机科学与技术",
+        "工作经历": "阿里巴巴高级算法工程师(2019-至今)",
+        "工作年限": "5年",
+        "技能特长": "Python, 机器学习, 推荐系统, TensorFlow, Spark",
+        "个人优势": "扎实的算法基础和丰富的工业界经验，推荐系统领域专家",
+        "未来规划": "成为AI算法领域技术专家，带领更大团队"
+      },
+      "sources": [
+        {
+          "type": "test_init",
+          "imported_at": "2026-02-06 17:22:12"
+        }
+      ],
+      "memberships": [
+        {
+          "group_id": "9b051550",
+          "joined_at": "2026-02-06 17:22:12",
+          "updated_at": "2026-02-06 17:22:12",
+          "fields": {
+            "role": "成员"
+          }
+        }
+      ],
+      "performance": {
+        "base_score": 0.0,
+        "events": [],
+        "updated_at": "2026-02-06 17:22:12"
+      },
+      "tasks": {
+        "events": [
+          {
+            "id": "t_53c07a2e",
+            "title": "项目评审会议",
+            "description": "讨论Q1项目进展和下一步计划",
+            "start_time": "2026-02-07 14:00:00",
+            "end_time": "2026-02-07 16:00:00",
+            "all_day": false,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          },
+          {
+            "id": "t_e61cd77b",
+            "title": "技术分享会",
+            "description": "分享推荐系统最新实践",
+            "start_time": "2026-02-09 14:00:00",
+            "end_time": "2026-02-09 15:30:00",
+            "all_day": false,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          },
+          {
+            "id": "t_6c90d2d7",
+            "title": "出差杭州",
+            "description": "参加技术大会",
+            "start_time": "2026-02-13 00:00:00",
+            "end_time": "2026-02-14 23:59:59",
+            "all_day": true,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          }
+        ],
+        "updated_at": "2026-02-06 17:22:12"
+      }
+    },
+    {
+      "id": "5e9e03d8",
+      "name": "王芳",
+      "phone": "13611112222",
+      "email": "wangfang@tencent.com",
+      "dedup": {
+        "strategy": "phone_then_email",
+        "key": "phone:13611112222"
+      },
+      "created_at": "2026-02-06 17:22:12",
+      "updated_at": "2026-02-06 17:22:12",
+      "profile": {
+        "姓名": "王芳",
+        "电话": "13611112222",
+        "邮箱": "wangfang@tencent.com",
+        "学历": "本科",
+        "学校": "北京大学",
+        "专业": "软件工程",
+        "工作经历": "腾讯前端开发工程师(2021-至今)",
+        "工作年限": "3年",
+        "技能特长": "React, Vue, TypeScript, 微信小程序, CSS",
+        "个人优势": "精通现代前端框架，良好的用户体验意识，快速学习能力强",
+        "未来规划": "成为前端技术专家并探索全栈发展"
+      },
+      "sources": [
+        {
+          "type": "test_init",
+          "imported_at": "2026-02-06 17:22:12"
+        }
+      ],
+      "memberships": [
+        {
+          "group_id": "9b051550",
+          "joined_at": "2026-02-06 17:22:12",
+          "updated_at": "2026-02-06 17:22:12",
+          "fields": {
+            "role": "成员"
+          }
+        }
+      ],
+      "performance": {
+        "base_score": 0.0,
+        "events": [],
+        "updated_at": "2026-02-06 17:22:12"
+      },
+      "tasks": {
+        "events": [
+          {
+            "id": "t_1143ddac",
+            "title": "前端技术评审",
+            "description": "评审新组件库设计方案",
+            "start_time": "2026-02-08 14:00:00",
+            "end_time": "2026-02-08 15:30:00",
+            "all_day": false,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          },
+          {
+            "id": "t_0af17291",
+            "title": "团队聚餐",
+            "description": "月度团队聚餐活动",
+            "start_time": "2026-02-11 14:00:00",
+            "end_time": "2026-02-11 16:00:00",
+            "all_day": false,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          },
+          {
+            "id": "t_275ab265",
+            "title": "小程序上线",
+            "description": "新版本小程序正式上线",
+            "start_time": "2026-02-14 00:00:00",
+            "end_time": "2026-02-14 23:59:59",
+            "all_day": true,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          }
+        ],
+        "updated_at": "2026-02-06 17:22:12"
+      }
+    },
+    {
+      "id": "5320fefa",
+      "name": "张伟",
+      "phone": "13987654321",
+      "email": "zhangwei@cas.cn",
+      "dedup": {
+        "strategy": "phone_then_email",
+        "key": "phone:13987654321"
+      },
+      "created_at": "2026-02-06 17:22:12",
+      "updated_at": "2026-02-06 17:22:12",
+      "profile": {
+        "姓名": "张伟",
+        "电话": "13987654321",
+        "邮箱": "zhangwei@cas.cn",
+        "学历": "博士",
+        "学校": "中国科学院",
+        "专业": "人工智能",
+        "工作经历": "华为AI研究院副教授(2018-至今)",
+        "工作年限": "8年",
+        "技能特长": "深度学习, NLP, PyTorch, 论文写作, 科研项目管理",
+        "个人优势": "NLP领域深厚积累，高水平论文发表能力，科研项目管理经验丰富",
+        "未来规划": "在学术领域继续深耕并培养优秀学生"
+      },
+      "sources": [
+        {
+          "type": "test_init",
+          "imported_at": "2026-02-06 17:22:12"
+        }
+      ],
+      "memberships": [
+        {
+          "group_id": "9b051550",
+          "joined_at": "2026-02-06 17:22:12",
+          "updated_at": "2026-02-06 17:22:12",
+          "fields": {
+            "role": "成员"
+          }
+        }
+      ],
+      "performance": {
+        "base_score": 0.0,
+        "events": [],
+        "updated_at": "2026-02-06 17:22:12"
+      },
+      "tasks": {
+        "events": [
+          {
+            "id": "t_142db924",
+            "title": "学术会议",
+            "description": "参加NLP领域国际会议",
+            "start_time": "2026-02-10 00:00:00",
+            "end_time": "2026-02-12 23:59:59",
+            "all_day": true,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          },
+          {
+            "id": "t_cc7c5748",
+            "title": "论文评审",
+            "description": "评审学生提交的论文初稿",
+            "start_time": "2026-02-12 14:00:00",
+            "end_time": "2026-02-12 17:00:00",
+            "all_day": false,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          },
+          {
+            "id": "t_9900cb61",
+            "title": "项目汇报",
+            "description": "向领导汇报项目进展",
+            "start_time": "2026-02-16 14:00:00",
+            "end_time": "2026-02-16 15:00:00",
+            "all_day": false,
+            "created_at": "2026-02-06 17:22:12",
+            "updated_at": "2026-02-06 17:22:12"
+          }
+        ],
+        "updated_at": "2026-02-06 17:22:12"
+      }
+    }
+  ]
+}
